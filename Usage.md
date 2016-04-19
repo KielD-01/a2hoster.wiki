@@ -6,5 +6,7 @@ After, You downloaded this files/cloned repo, You need to load into Your directo
 Run next command in cases:
 
 `sudo tar -zxvf a2hoster.tar` for tarball archieve
+
 `sudo unzip -r a2hoster.zip` for zip package
+
 `sudo ./a2hoster.sh | bash a2hoster.sh` to execute script
